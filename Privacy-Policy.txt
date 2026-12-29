@@ -1,0 +1,40 @@
+DriveGauge OBD – Privacy Policy
+Effective date: 28 December 2026
+
+DriveGauge OBD ("the app") shows live engine data from your vehicle's OBD-II port using a Bluetooth OBD-II (ELM327-compatible) adapter that you own. This policy explains what data the app handles.
+
+Summary
+The developer does not operate any server and does not collect, store or sell your vehicle data or personal details.
+The app requires no user account.
+The Google Play version displays a banner ad via Google AdMob, which may collect device and ad-interaction data as described below.
+Vehicle data (on-device only)
+Live vehicle readings (engine RPM, speed, coolant temperature, throttle position, manifold pressure, battery voltage, etc.) are read from your OBD-II adapter and displayed in real time. They stay in memory, are discarded when the connection stops, and are never uploaded.
+Selected Bluetooth adapter (name and MAC address) is saved locally on your phone so the app can reconnect automatically. It never leaves your device and is removed when you uninstall the app.
+Advertising (Google AdMob)
+The Google Play version of DriveGauge OBD uses the Google Mobile Ads SDK (AdMob) to display a banner ad on the phone screen while parked (the banner hides automatically when the vehicle is moving). Google and its ad partners may collect and process:
+
+Device identifiers (such as the Android Advertising ID)
+IP address (used to estimate approximate location)
+App interaction and ad performance data (impressions, clicks)
+Crash logs and diagnostics from the ads SDK
+Where required by law (including the EEA and UK), the app shows Google's consent dialog before loading ads, and provides an Ad privacy settings button in the app so you can change or withdraw consent at any time. You can also reset or delete your Android Advertising ID in your phone's Settings → Google → Ads.
+
+Learn more about how Google uses data in partner apps: Google Privacy & Terms.
+
+Permissions
+Nearby devices / Bluetooth connect: used only to connect to your paired OBD-II adapter.
+Notifications and foreground service (connected device): used to show an ongoing notification while keeping the Bluetooth connection to your adapter open.
+Internet / network state: used only by Google AdMob to load banner ads and consent forms.
+The app does not request precise location, contacts, camera, microphone or storage permissions.
+
+Vehicle safety
+The app only sends standard OBD-II "Mode 01" requests, which read current data. It does not write to, reprogram or change the settings of any vehicle control unit. Set up and view the app only while parked, or let a passenger operate it. Always obey local laws about phone use while driving.
+
+Children
+The app is not directed at children under 13.
+
+Changes
+If this policy changes, the updated version will be posted at this address with a new effective date.
+
+Contact
+Questions: sm2tp23@gmail.com
